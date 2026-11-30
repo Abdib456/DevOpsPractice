@@ -13,7 +13,9 @@ Tracking my progress through the **CoderCo DevOps Course**, including coursework
 | Git | ✅ Completed | Module complete |
 | Networking | ✅ Completed | Module complete |
 | Docker | ✅ Completed for Now | Core tasks + 2 bonus tasks, Quiz: 29/30 |
-| AWS | 🚧 In Progress | Current module |
+| AWS | ✅ Completed for Now | Video lessons complete |
+| Terraform | ✅ Completed for Now | Video lessons complete, Quiz: 29/30 |
+| CI/CD | 🚧 In Progress | Starting video lessons |
 
 ---
 
@@ -98,34 +100,68 @@ Tracking my progress through the **CoderCo DevOps Course**, including coursework
 
 ## ☁️ AWS
 
+**Status:** ✅ Completed for Now
+
+### Coursework
+- [x] Completed AWS video lessons
+- [ ] Complete AWS practical tasks and assignments
+- [ ] Document AWS practical work and key notes
+
+> Completed the AWS video content for now. Outstanding assignments and practical work will be revisited once the remaining course content has been completed.
+
+---
+
+## 🏗️ Terraform
+
+**Status:** ✅ Completed for Now
+
+### Coursework
+- [x] Completed Terraform video lessons
+- [x] Completed Terraform Quiz — **29/30**
+- [ ] Complete Terraform practical assignments
+- [ ] Document Terraform practical work and key notes
+
+> Completed all Terraform video lessons and achieved 29/30 in the quiz. Practical assignments will be completed later.
+
+---
+
+## 🔄 CI/CD
+
 **Status:** 🚧 In Progress
 
 ### Coursework
-- [ ] Complete AWS video lessons
-- [ ] Complete AWS practical tasks and assignments
-- [ ] Complete AWS quiz
-- [ ] Document AWS practical work and key notes
+- [ ] Complete CI/CD video lessons
+- [ ] Complete CI/CD practical assignments
+- [ ] Complete CI/CD quiz
+- [ ] Document CI/CD practical work and key notes
+
+> Starting the CI/CD video lessons. Assignments and the quiz will be completed afterwards.
 
 ---
 
 ## 🎯 Current Focus
 
-**AWS**
+**CI/CD**
 
-Currently moving on to the AWS module, building on the Linux, Bash, Git, Networking, and Docker knowledge developed so far.
+Having completed the video content for AWS and Terraform, I'm now moving on to the CI/CD module.
+
+The current approach is to **finish all remaining course video content and quizzes first**, before going back through the modules to complete outstanding assignments, practical exercises, challenges, and documentation.
 
 ### 📌 Foundational Review & Outstanding Tasks
 
-Alongside progressing through AWS, I still need to revisit the previous modules to consolidate my understanding and complete any outstanding work.
+Alongside progressing through the remaining course content, I still need to revisit previous modules to consolidate my understanding and complete any outstanding work.
 
-This includes **Linux, Bash, Git, Networking, and Docker**.
+This includes **Linux, Bash, Git, Networking, Docker, AWS, and Terraform**, as well as the upcoming CI/CD practical work.
 
 - [ ] Return to and complete any outstanding tasks, challenges, or exercises from previous modules
+- [ ] Complete outstanding AWS practical assignments
+- [ ] Complete outstanding Terraform practical assignments
+- [ ] Complete CI/CD practical assignments and quiz
 - [ ] Add clear comments and documentation to previous work where needed
 - [ ] Create structured notes in **Goodnotes on my iPad**, covering key concepts, commands, and important information from each module
-- [ ] Improve my Github Landing Page
+- [ ] Improve my GitHub Landing Page
 
-> **Goal:** Continue progressing through the **AWS module** while revisiting and strengthening the foundational modules, completing outstanding tasks, and consolidating key knowledge for future DevOps learning.
+> **Goal:** Finish the remaining course video content and quizzes first, then work through all outstanding assignments and practical exercises across the modules. Continue strengthening foundational knowledge, documenting practical work, and building towards more advanced DevOps projects.
 
 ## About This Repository
 
